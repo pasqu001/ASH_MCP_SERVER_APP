@@ -1,0 +1,6 @@
+mcp
+fastapi
+uvicorn
+openai>=1.40.0
+python-dotenv>=1.0.1
+requests>=2.32.3
